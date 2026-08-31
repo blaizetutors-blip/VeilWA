@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="veil_green">#0B7A53</color>
+    <color name="veil_green_dark">#07583C</color>
+    <color name="veil_surface">#F4F8F6</color>
+    <color name="veil_hook">#8B1E3F</color>
+</resources>
